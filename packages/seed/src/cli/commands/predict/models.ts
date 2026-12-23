@@ -13,7 +13,7 @@ export const getCurrentModel = () => {
 };
 
 const openAIModel = (
-  modelName = "gpt-3.5-turbo-0125",
+  modelName = "gpt-5.6-terra",
   apiKey = process.env["OPENAI_API_KEY"],
 ) => {
   if (!apiKey) {
@@ -21,7 +21,6 @@ const openAIModel = (
   }
   return new ChatOpenAI({
     modelName,
-    temperature: 0.9,
     openAIApiKey: apiKey,
     maxConcurrency: 10,
   });
